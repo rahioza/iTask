@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16096" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="DocAttachmentListTblCell" customModule="iTask" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4nu-Fg-Bmg">
+                        <rect key="frame" x="15" y="7" width="290" height="30"/>
+                        <subviews>
+                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qgU-k8-3ow">
+                                <rect key="frame" x="5" y="0.0" width="255" height="30"/>
+                                <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="17"/>
+                                <color key="textColor" red="0.062745098040000002" green="0.12941176469999999" blue="0.22352941179999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="22"/>
+                                </variation>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MgK-w6-Ne7">
+                                <rect key="frame" x="263" y="3" width="22" height="22"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="22" id="9BV-Oz-L6k"/>
+                                    <constraint firstAttribute="width" secondItem="MgK-w6-Ne7" secondAttribute="height" multiplier="1:1" id="HQe-hJ-bEa"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="8" minY="0.0" maxX="0.0" maxY="8"/>
+                                <state key="normal" image="icon_document_delete"/>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <constraints>
+                            <constraint firstItem="MgK-w6-Ne7" firstAttribute="top" secondItem="4nu-Fg-Bmg" secondAttribute="top" constant="3" id="Hbh-rG-Kmt"/>
+                            <constraint firstItem="qgU-k8-3ow" firstAttribute="leading" secondItem="4nu-Fg-Bmg" secondAttribute="leading" constant="5" id="ekb-N3-yiv"/>
+                            <constraint firstItem="qgU-k8-3ow" firstAttribute="top" secondItem="4nu-Fg-Bmg" secondAttribute="top" id="ewL-ET-edD"/>
+                            <constraint firstAttribute="trailing" secondItem="qgU-k8-3ow" secondAttribute="trailing" constant="30" id="poT-y5-Zne"/>
+                            <constraint firstAttribute="trailing" secondItem="MgK-w6-Ne7" secondAttribute="trailing" constant="5" id="tpM-OS-cTD"/>
+                            <constraint firstAttribute="bottom" secondItem="qgU-k8-3ow" secondAttribute="bottom" id="uOD-jv-TN4"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="4nu-Fg-Bmg" secondAttribute="bottom" constant="7" id="LyY-Ky-bz3"/>
+                    <constraint firstItem="4nu-Fg-Bmg" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="7" id="NJX-aC-9Oh"/>
+                    <constraint firstAttribute="trailing" secondItem="4nu-Fg-Bmg" secondAttribute="trailing" constant="15" id="Uso-hA-tfY"/>
+                    <constraint firstItem="4nu-Fg-Bmg" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="pmO-Bc-20p"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btn_remove" destination="MgK-w6-Ne7" id="bE5-uZ-2ib"/>
+                <outlet property="lblTitle" destination="qgU-k8-3ow" id="Y7D-lE-Kwx"/>
+                <outlet property="vw_border" destination="4nu-Fg-Bmg" id="gdc-MP-Sps"/>
+            </connections>
+            <point key="canvasLocation" x="131.8840579710145" y="92.410714285714278"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="icon_document_delete" width="40" height="40"/>
+    </resources>
+</document>
