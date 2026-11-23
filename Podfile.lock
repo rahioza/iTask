@@ -105,12 +105,8 @@ DEPENDENCIES:
   - Toast-Swift
 
 SPEC REPOS:
-  https://github.com/CocoaPods/Specs.git:
-    - Alamofire
-    - FMDB
-    - IQKeyboardManagerSwift
-    - SwiftyJSON
   trunk:
+    - Alamofire
     - CropViewController
     - Firebase
     - FirebaseAnalytics
@@ -118,16 +114,19 @@ SPEC REPOS:
     - FirebaseCoreDiagnostics
     - FirebaseCrashlytics
     - FirebaseInstallations
+    - FMDB
     - FSCalendar
     - GoogleAppMeasurement
     - GoogleDataTransport
     - GoogleUtilities
     - IGColorPicker
+    - IQKeyboardManagerSwift
     - M13Checkbox
     - nanopb
     - PaddingLabel
     - PromisesObjC
     - SDWebImage
+    - SwiftyJSON
     - TLPhotoPicker
     - Toast-Swift
 
@@ -158,4 +157,4 @@ SPEC CHECKSUMS:
 
 PODFILE CHECKSUM: 3e4230aab67d5bcced03ef456bf474716b7c071b
 
-COCOAPODS: 1.9.3
+COCOAPODS: 1.16.2

@@ -21,7 +21,7 @@ let currentDeviceType = (UIDevice.current.userInterfaceIdiom == .pad) ? 2 : 1
 struct API
 {
     //static let baseURL = "http://intelligrp.com/itask/public/api/"
-    static let baseURL = "http://itask.intelligrp.com/api/"
+    static let baseURL = "http://itask.intellimanagement.com/api/"
     //static let baseURL = "http://itask.canadasentinel.ca/api/" //last this one
     //static let baseURL = "http://192.168.1.51/api/"
     static let siteURL = "http://itask.canadasentinel.ca/"
