@@ -251,6 +251,7 @@
 		6E21237366B1D729C039502E /* Pods-iTask.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iTask.debug.xcconfig"; path = "Pods/Target Support Files/Pods-iTask/Pods-iTask.debug.xcconfig"; sourceTree = "<group>"; };
 		75F67063DFB1D97979311390 /* Pods_iTask.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iTask.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		76458839F8001E2FFB33C3DE /* Pods-INTaskUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-INTaskUITests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-INTaskUITests/Pods-INTaskUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		84689E8A30B3FABD0064721D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 		B538901F4552DD78A9108640 /* Pods-INTask.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-INTask.debug.xcconfig"; path = "Pods/Target Support Files/Pods-INTask/Pods-INTask.debug.xcconfig"; sourceTree = "<group>"; };
 		BE8314268573BF8DAFECF263 /* Pods-iTaskTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iTaskTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-iTaskTests/Pods-iTaskTests.release.xcconfig"; sourceTree = "<group>"; };
 		DB6B711D801040C53C0C181F /* Pods-INTask.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-INTask.release.xcconfig"; path = "Pods/Target Support Files/Pods-INTask/Pods-INTask.release.xcconfig"; sourceTree = "<group>"; };
@@ -452,6 +453,7 @@
 		43112EBF2342240B0076D7A8 = {
 			isa = PBXGroup;
 			children = (
+				84689E8A30B3FABD0064721D /* README.md */,
 				43112ECA2342240C0076D7A8 /* iTask */,
 				43112EDF234224110076D7A8 /* iTaskTests */,
 				43112EEA234224110076D7A8 /* iTaskUITests */,
